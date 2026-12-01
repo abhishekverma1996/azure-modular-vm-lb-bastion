@@ -1,0 +1,23 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# tfvars — secrets kabhi commit mat karo; sirf .example + environments/ track hote hain
+*.tfvars
+!*.tfvars.example
+!environments/*.tfvars
+
+# CLI / linters
+.tflint.d/
+checkov.sarif
+.tfsec/
+
+# OS/editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
