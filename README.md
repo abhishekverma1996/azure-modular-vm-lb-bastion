@@ -81,6 +81,20 @@ module.rg → module.vnet → module.subnet ──► module.nsg (uses subnet_ma
                           └──► module.vnet_peering (optional)
 ```
 
+**Mermaid — same flow, rendered interactively:**
+
+```mermaid
+graph TD
+    A[module.rg] --> B[module.vnet]
+    B --> C[module.subnet]
+    C --> D[module.nsg]
+    C --> E[module.vm]
+    E --> F[module.lb]
+    C --> G[module.bastion]
+    C --> H[module.vnet_peering]
+    D --> E
+```
+
 ---
 
 ## 3. What was used, and why
